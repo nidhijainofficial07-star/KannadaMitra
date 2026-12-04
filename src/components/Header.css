@@ -22,12 +22,6 @@
 }
 
 /* Global header and navigation refinement */
-.brand-logo {
-  width: 42px;
-  height: 42px;
-  object-fit: contain;
-  display: block;
-}
 .topbar {
   min-width: 0;
   gap: 14px;
@@ -184,4 +178,13 @@
   .nav-bar button {
     transition: none;
   }
+}
+/* KannadaMitra image logo */
+.brand-logo {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+  border-radius: 12px;
 }
