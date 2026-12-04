@@ -22,7 +22,12 @@
 }
 
 /* Global header and navigation refinement */
-
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  display: block;
+}
 .topbar {
   min-width: 0;
   gap: 14px;

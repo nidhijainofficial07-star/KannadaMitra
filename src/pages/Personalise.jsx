@@ -34,7 +34,7 @@ export default function Personalise({ profile, onSave, onSkip, onReset, editing 
   return (
     <main className={`personalise-page ${editing ? 'editing' : ''}`}>
       {!editing && <div className="personalise-top">
-        <div className="brand welcome-brand"><span className="brand-mark kannada">ಕ</span><span><strong>KannadaMitra</strong><small>Your Friendly Guide to Kannada</small></span></div>
+        <div className="brand welcome-brand"><img src="/favicon.png" alt="KannadaMitra" className="brand-logo" /><span><strong>KannadaMitra</strong><small>Your Friendly Guide to Kannada</small></span></div>
         <button className="skip-button" onClick={onSkip}>Skip for now</button>
       </div>}
       <section className="personalise-card card">

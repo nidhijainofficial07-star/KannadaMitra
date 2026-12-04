@@ -6,7 +6,7 @@ export default function Welcome({ onStart }) {
     <main className="welcome">
       <div className="welcome-nav">
         <div className="brand welcome-brand">
-          <span className="brand-mark kannada">ಕ</span>
+          <img src="/favicon.png" alt="KannadaMitra" className="brand-logo" />
           <span><strong>KannadaMitra</strong><small>Your Friendly Guide to Kannada</small></span>
         </div>
         <span className="welcome-pill">Made for beginners</span>
