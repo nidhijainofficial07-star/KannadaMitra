@@ -14,7 +14,11 @@ export default function Header({ page, navigate, xp, streak }) {
     <>
       <header className="topbar">
         <button className="brand" onClick={() => navigate('dashboard')} aria-label="KannadaMitra home">
-          <img src="/favicon.png" alt="KannadaMitra" className="brand-logo" />
+          <img
+  src="/favicon.png"
+  alt="KannadaMitra"
+  className="brand-logo"
+/>
           <span><strong>KannadaMitra</strong><small>Your Friendly Guide to Kannada</small></span>
         </button>
         <div className="header-stats">
